@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:20:30Z",
+  "generated_at": "2026-11-29T16:57:02Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,10 +15,10 @@
   ],
   "totals": {
     "students": 27,
-    "points": 323,
-    "messages": 106,
-    "pitches": 318,
-    "applications": 286,
+    "points": 330,
+    "messages": 110,
+    "pitches": 328,
+    "applications": 296,
     "videos": 65
   },
   "standings": {
@@ -26,14 +26,14 @@
       "leaders": [
         "1513284857390698557"
       ],
-      "score": 74,
+      "score": 77,
       "tie": false
     },
     "most_active": {
       "leaders": [
         "750036813523189782"
       ],
-      "score": 32,
+      "score": 33,
       "tie": false,
       "ineligible": [
         "1513284857390698557"
@@ -45,9 +45,9 @@
       "id": "1513284857390698557",
       "display_name": "Andres",
       "avatar": "f3a09e4b57c5642070b56b4d44914581",
-      "points": 74,
-      "win_days": 18,
-      "done_days": 19,
+      "points": 77,
+      "win_days": 19,
+      "done_days": 20,
       "brand_days": 9,
       "messages": 1,
       "daily": {
@@ -134,6 +134,92 @@
           "brand": 2,
           "done": 2,
           "win": 1
+        },
+        "2026-11-28": {
+          "done": 2,
+          "win": 1
+        }
+      }
+    },
+    {
+      "id": "750036813523189782",
+      "display_name": "Jason LindzTryz",
+      "avatar": "deccfb9bbe4007c678e33bb66e811f0e",
+      "points": 56,
+      "win_days": 12,
+      "done_days": 14,
+      "brand_days": 8,
+      "messages": 33,
+      "daily": {
+        "2026-11-09": {
+          "win": 1,
+          "done": 2,
+          "brand": 2
+        },
+        "2026-11-10": {
+          "win": 1,
+          "done": 2
+        },
+        "2026-11-11": {
+          "brand": 2,
+          "done": 2,
+          "win": 1
+        },
+        "2026-11-12": {
+          "done": 2
+        },
+        "2026-11-13": {
+          "win": 1,
+          "done": 2
+        },
+        "2026-11-14": {
+          "done": 2
+        },
+        "2026-11-15": {
+          "brand": 2,
+          "win": 1
+        },
+        "2026-11-17": {
+          "win": 1
+        },
+        "2026-11-18": {
+          "brand": 2
+        },
+        "2026-11-19": {
+          "done": 2
+        },
+        "2026-11-20": {
+          "brand": 2,
+          "done": 2,
+          "win": 1
+        },
+        "2026-11-21": {
+          "win": 1
+        },
+        "2026-11-22": {
+          "done": 2
+        },
+        "2026-11-23": {
+          "win": 1,
+          "done": 2
+        },
+        "2026-11-24": {
+          "brand": 2,
+          "win": 1,
+          "done": 2
+        },
+        "2026-11-25": {
+          "win": 1,
+          "brand": 2,
+          "done": 2
+        },
+        "2026-11-27": {
+          "win": 1,
+          "done": 2
+        },
+        "2026-11-28": {
+          "done": 2,
+          "brand": 2
         }
       }
     },
@@ -217,84 +303,6 @@
         "2026-11-28": {
           "win": 1,
           "brand": 2
-        }
-      }
-    },
-    {
-      "id": "750036813523189782",
-      "display_name": "Jason LindzTryz",
-      "avatar": "deccfb9bbe4007c678e33bb66e811f0e",
-      "points": 52,
-      "win_days": 12,
-      "done_days": 13,
-      "brand_days": 7,
-      "messages": 32,
-      "daily": {
-        "2026-11-09": {
-          "win": 1,
-          "done": 2,
-          "brand": 2
-        },
-        "2026-11-10": {
-          "win": 1,
-          "done": 2
-        },
-        "2026-11-11": {
-          "brand": 2,
-          "done": 2,
-          "win": 1
-        },
-        "2026-11-12": {
-          "done": 2
-        },
-        "2026-11-13": {
-          "win": 1,
-          "done": 2
-        },
-        "2026-11-14": {
-          "done": 2
-        },
-        "2026-11-15": {
-          "brand": 2,
-          "win": 1
-        },
-        "2026-11-17": {
-          "win": 1
-        },
-        "2026-11-18": {
-          "brand": 2
-        },
-        "2026-11-19": {
-          "done": 2
-        },
-        "2026-11-20": {
-          "brand": 2,
-          "done": 2,
-          "win": 1
-        },
-        "2026-11-21": {
-          "win": 1
-        },
-        "2026-11-22": {
-          "done": 2
-        },
-        "2026-11-23": {
-          "win": 1,
-          "done": 2
-        },
-        "2026-11-24": {
-          "brand": 2,
-          "win": 1,
-          "done": 2
-        },
-        "2026-11-25": {
-          "win": 1,
-          "brand": 2,
-          "done": 2
-        },
-        "2026-11-27": {
-          "win": 1,
-          "done": 2
         }
       }
     },
@@ -571,7 +579,7 @@
       "win_days": 4,
       "done_days": 0,
       "brand_days": 0,
-      "messages": 12,
+      "messages": 14,
       "daily": {
         "2026-11-10": {
           "win": 1
@@ -619,7 +627,7 @@
       "win_days": 2,
       "done_days": 0,
       "brand_days": 0,
-      "messages": 8,
+      "messages": 9,
       "daily": {
         "2026-11-18": {
           "win": 1
