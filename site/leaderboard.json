@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:01:28Z",
+  "generated_at": "2026-12-04T22:01:56Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,9 +15,9 @@
   ],
   "totals": {
     "students": 27,
-    "points": 404,
-    "messages": 135,
-    "pitches": 478,
+    "points": 411,
+    "messages": 137,
+    "pitches": 498,
     "applications": 342,
     "videos": 101
   },
@@ -33,7 +33,7 @@
       "leaders": [
         "750036813523189782"
       ],
-      "score": 35,
+      "score": 36,
       "tie": false,
       "ineligible": [
         "1513284857390698557"
@@ -164,11 +164,11 @@
       "id": "750036813523189782",
       "display_name": "Jason LindzTryz",
       "avatar": "deccfb9bbe4007c678e33bb66e811f0e",
-      "points": 73,
+      "points": 77,
       "win_days": 15,
-      "done_days": 19,
-      "brand_days": 10,
-      "messages": 35,
+      "done_days": 20,
+      "brand_days": 11,
+      "messages": 36,
       "daily": {
         "2026-11-09": {
           "win": 1,
@@ -259,6 +259,10 @@
           "brand": 2,
           "done": 2,
           "win": 1
+        },
+        "2026-12-04": {
+          "brand": 2,
+          "done": 2
         }
       }
     },
@@ -270,7 +274,7 @@
       "win_days": 16,
       "done_days": 11,
       "brand_days": 15,
-      "messages": 18,
+      "messages": 19,
       "daily": {
         "2026-11-09": {
           "brand": 2,
@@ -366,9 +370,9 @@
       "id": "434557217132380167",
       "display_name": "Pasc",
       "avatar": "66223a59a29b97da97733f61d9854524",
-      "points": 49,
-      "win_days": 9,
-      "done_days": 12,
+      "points": 52,
+      "win_days": 10,
+      "done_days": 13,
       "brand_days": 8,
       "messages": 7,
       "daily": {
@@ -439,6 +443,10 @@
           "brand": 2
         },
         "2026-12-03": {
+          "done": 2
+        },
+        "2026-12-04": {
+          "win": 1,
           "done": 2
         }
       }
