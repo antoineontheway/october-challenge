@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:28:18Z",
+  "generated_at": "2026-12-05T17:14:22Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -16,7 +16,7 @@
   "totals": {
     "students": 27,
     "points": 415,
-    "messages": 137,
+    "messages": 138,
     "pitches": 501,
     "applications": 349,
     "videos": 101
@@ -801,6 +801,17 @@
       "daily": {}
     },
     {
+      "id": "419739053722828800",
+      "display_name": "viseth",
+      "avatar": "a1eb417f5204122c39a925c349d2db2e",
+      "points": 0,
+      "win_days": 0,
+      "done_days": 0,
+      "brand_days": 0,
+      "messages": 2,
+      "daily": {}
+    },
+    {
       "id": "970409616909410406",
       "display_name": "@bradjsherrod",
       "avatar": "847ad297732e2adee9e9aa30fe4a1cc2",
@@ -815,17 +826,6 @@
       "id": "1556881686451462165",
       "display_name": "Chefglobal",
       "avatar": "9a24c852d40b54ddd911f56c47d0f8e4",
-      "points": 0,
-      "win_days": 0,
-      "done_days": 0,
-      "brand_days": 0,
-      "messages": 1,
-      "daily": {}
-    },
-    {
-      "id": "419739053722828800",
-      "display_name": "viseth",
-      "avatar": "a1eb417f5204122c39a925c349d2db2e",
       "points": 0,
       "win_days": 0,
       "done_days": 0,
