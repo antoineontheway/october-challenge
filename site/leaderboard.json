@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:54:41Z",
+  "generated_at": "2026-12-07T01:53:47Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,11 +15,11 @@
   ],
   "totals": {
     "students": 27,
-    "points": 425,
-    "messages": 143,
+    "points": 427,
+    "messages": 144,
     "pitches": 514,
     "applications": 366,
-    "videos": 101
+    "videos": 113
   },
   "standings": {
     "most_consistent": {
@@ -172,9 +172,9 @@
       "id": "750036813523189782",
       "display_name": "Jason LindzTryz",
       "avatar": "deccfb9bbe4007c678e33bb66e811f0e",
-      "points": 80,
+      "points": 82,
       "win_days": 16,
-      "done_days": 21,
+      "done_days": 22,
       "brand_days": 11,
       "messages": 38,
       "daily": {
@@ -275,6 +275,9 @@
         "2026-12-05": {
           "done": 2,
           "win": 1
+        },
+        "2026-12-06": {
+          "done": 2
         }
       }
     },
@@ -756,7 +759,7 @@
       "win_days": 2,
       "done_days": 0,
       "brand_days": 0,
-      "messages": 11,
+      "messages": 12,
       "daily": {
         "2026-11-18": {
           "win": 1
