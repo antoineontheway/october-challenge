@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:46:10Z",
+  "generated_at": "2026-12-08T20:28:43Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,9 +15,9 @@
   ],
   "totals": {
     "students": 27,
-    "points": 441,
+    "points": 448,
     "messages": 145,
-    "pitches": 530,
+    "pitches": 560,
     "applications": 376,
     "videos": 118
   },
@@ -181,9 +181,9 @@
       "id": "750036813523189782",
       "display_name": "Jason LindzTryz",
       "avatar": "deccfb9bbe4007c678e33bb66e811f0e",
-      "points": 83,
+      "points": 85,
       "win_days": 17,
-      "done_days": 22,
+      "done_days": 23,
       "brand_days": 11,
       "messages": 38,
       "daily": {
@@ -288,6 +288,9 @@
         "2026-12-06": {
           "done": 2,
           "win": 1
+        },
+        "2026-12-08": {
+          "done": 2
         }
       }
     },
@@ -295,8 +298,8 @@
       "id": "101057946716209152",
       "display_name": "Sam Han",
       "avatar": "a4e2e4c1f8b6c5e94eb80e1a8f96e789",
-      "points": 69,
-      "win_days": 17,
+      "points": 70,
+      "win_days": 18,
       "done_days": 11,
       "brand_days": 15,
       "messages": 19,
@@ -391,6 +394,9 @@
         },
         "2026-12-04": {
           "win": 1
+        },
+        "2026-12-08": {
+          "win": 1
         }
       }
     },
@@ -398,9 +404,9 @@
       "id": "434557217132380167",
       "display_name": "Pasc",
       "avatar": "66223a59a29b97da97733f61d9854524",
-      "points": 58,
+      "points": 60,
       "win_days": 12,
-      "done_days": 15,
+      "done_days": 16,
       "brand_days": 8,
       "messages": 8,
       "daily": {
@@ -486,6 +492,9 @@
         "2026-12-07": {
           "done": 2,
           "win": 1
+        },
+        "2026-12-08": {
+          "done": 2
         }
       }
     },
@@ -604,9 +613,9 @@
       "id": "1288380188186644552",
       "display_name": "Everest/Ryan",
       "avatar": "d85a56c15a05a7de616788d5e88ff183",
-      "points": 16,
+      "points": 18,
       "win_days": 4,
-      "done_days": 5,
+      "done_days": 6,
       "brand_days": 1,
       "messages": 4,
       "daily": {
@@ -635,6 +644,9 @@
         },
         "2026-11-25": {
           "win": 1
+        },
+        "2026-12-08": {
+          "done": 2
         }
       }
     },
