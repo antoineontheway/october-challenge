@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:55:35Z",
+  "generated_at": "2026-12-08T03:34:08Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,18 +15,18 @@
   ],
   "totals": {
     "students": 27,
-    "points": 433,
+    "points": 440,
     "messages": 145,
-    "pitches": 524,
-    "applications": 366,
-    "videos": 113
+    "pitches": 530,
+    "applications": 376,
+    "videos": 118
   },
   "standings": {
     "most_consistent": {
       "leaders": [
         "1513284857390698557"
       ],
-      "score": 102,
+      "score": 104,
       "tie": false
     },
     "most_active": {
@@ -45,9 +45,9 @@
       "id": "1513284857390698557",
       "display_name": "Andres",
       "avatar": "f3a09e4b57c5642070b56b4d44914581",
-      "points": 102,
+      "points": 104,
       "win_days": 26,
-      "done_days": 28,
+      "done_days": 29,
       "brand_days": 10,
       "messages": 1,
       "daily": {
@@ -171,7 +171,8 @@
           "win": 1
         },
         "2026-12-07": {
-          "brand": 2
+          "brand": 2,
+          "done": 2
         }
       }
     },
@@ -396,9 +397,9 @@
       "id": "434557217132380167",
       "display_name": "Pasc",
       "avatar": "66223a59a29b97da97733f61d9854524",
-      "points": 55,
-      "win_days": 11,
-      "done_days": 14,
+      "points": 58,
+      "win_days": 12,
+      "done_days": 15,
       "brand_days": 8,
       "messages": 8,
       "daily": {
@@ -480,6 +481,10 @@
         },
         "2026-12-06": {
           "done": 2
+        },
+        "2026-12-07": {
+          "done": 2,
+          "win": 1
         }
       }
     },
@@ -636,8 +641,8 @@
       "id": "1318454890103570483",
       "display_name": "Josiah",
       "avatar": "652dd5813aa997598daba9b6e6d450bf",
-      "points": 13,
-      "win_days": 5,
+      "points": 14,
+      "win_days": 6,
       "done_days": 3,
       "brand_days": 1,
       "messages": 6,
@@ -663,6 +668,9 @@
           "brand": 2
         },
         "2026-12-01": {
+          "win": 1
+        },
+        "2026-12-07": {
           "win": 1
         }
       }
@@ -796,13 +804,16 @@
       "id": "419739053722828800",
       "display_name": "viseth",
       "avatar": "a1eb417f5204122c39a925c349d2db2e",
-      "points": 1,
-      "win_days": 1,
+      "points": 2,
+      "win_days": 2,
       "done_days": 0,
       "brand_days": 0,
       "messages": 2,
       "daily": {
         "2026-12-05": {
+          "win": 1
+        },
+        "2026-12-07": {
           "win": 1
         }
       }
