@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:29:05Z",
+  "generated_at": "2026-12-10T05:04:47Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,10 +15,10 @@
   ],
   "totals": {
     "students": 27,
-    "points": 460,
-    "messages": 153,
-    "pitches": 575,
-    "applications": 381,
+    "points": 469,
+    "messages": 154,
+    "pitches": 592,
+    "applications": 385,
     "videos": 118
   },
   "standings": {
@@ -26,14 +26,14 @@
       "leaders": [
         "1513284857390698557"
       ],
-      "score": 108,
+      "score": 111,
       "tie": false
     },
     "most_active": {
       "leaders": [
         "750036813523189782"
       ],
-      "score": 39,
+      "score": 40,
       "tie": false,
       "ineligible": [
         "1513284857390698557"
@@ -45,9 +45,9 @@
       "id": "1513284857390698557",
       "display_name": "Andres",
       "avatar": "f3a09e4b57c5642070b56b4d44914581",
-      "points": 108,
-      "win_days": 28,
-      "done_days": 30,
+      "points": 111,
+      "win_days": 29,
+      "done_days": 31,
       "brand_days": 10,
       "messages": 1,
       "daily": {
@@ -178,6 +178,10 @@
         "2026-12-08": {
           "done": 2,
           "win": 1
+        },
+        "2026-12-09": {
+          "win": 1,
+          "done": 2
         }
       }
     },
@@ -185,11 +189,11 @@
       "id": "750036813523189782",
       "display_name": "Jason LindzTryz",
       "avatar": "deccfb9bbe4007c678e33bb66e811f0e",
-      "points": 88,
+      "points": 90,
       "win_days": 18,
-      "done_days": 23,
+      "done_days": 24,
       "brand_days": 12,
-      "messages": 39,
+      "messages": 40,
       "daily": {
         "2026-11-09": {
           "win": 1,
@@ -297,6 +301,9 @@
           "done": 2,
           "brand": 2,
           "win": 1
+        },
+        "2026-12-09": {
+          "done": 2
         }
       }
     },
@@ -304,8 +311,8 @@
       "id": "101057946716209152",
       "display_name": "Sam Han",
       "avatar": "a4e2e4c1f8b6c5e94eb80e1a8f96e789",
-      "points": 70,
-      "win_days": 18,
+      "points": 71,
+      "win_days": 19,
       "done_days": 11,
       "brand_days": 15,
       "messages": 22,
@@ -403,6 +410,9 @@
         },
         "2026-12-08": {
           "win": 1
+        },
+        "2026-12-09": {
+          "win": 1
         }
       }
     },
@@ -410,10 +420,10 @@
       "id": "434557217132380167",
       "display_name": "Pasc",
       "avatar": "66223a59a29b97da97733f61d9854524",
-      "points": 63,
+      "points": 65,
       "win_days": 13,
       "done_days": 17,
-      "brand_days": 8,
+      "brand_days": 9,
       "messages": 9,
       "daily": {
         "2026-11-09": {
@@ -504,7 +514,8 @@
           "win": 1
         },
         "2026-12-09": {
-          "done": 2
+          "done": 2,
+          "brand": 2
         }
       }
     },
@@ -800,8 +811,8 @@
       "id": "1524924968188641290",
       "display_name": "Elizabeth",
       "avatar": "a6ed3ac579c0c042f92bb6d608aa67dc",
-      "points": 2,
-      "win_days": 2,
+      "points": 3,
+      "win_days": 3,
       "done_days": 0,
       "brand_days": 0,
       "messages": 13,
@@ -810,6 +821,9 @@
           "win": 1
         },
         "2026-11-23": {
+          "win": 1
+        },
+        "2026-12-09": {
           "win": 1
         }
       }
