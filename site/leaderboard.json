@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:18:31Z",
+  "generated_at": "2026-12-12T01:32:33Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,8 +15,8 @@
   ],
   "totals": {
     "students": 27,
-    "points": 484,
-    "messages": 156,
+    "points": 489,
+    "messages": 168,
     "pitches": 613,
     "applications": 399,
     "videos": 118
@@ -33,7 +33,7 @@
       "leaders": [
         "750036813523189782"
       ],
-      "score": 41,
+      "score": 44,
       "tie": false,
       "ineligible": [
         "1513284857390698557"
@@ -198,7 +198,7 @@
       "win_days": 19,
       "done_days": 25,
       "brand_days": 12,
-      "messages": 41,
+      "messages": 44,
       "daily": {
         "2026-11-09": {
           "win": 1,
@@ -437,7 +437,7 @@
       "win_days": 13,
       "done_days": 18,
       "brand_days": 9,
-      "messages": 9,
+      "messages": 12,
       "daily": {
         "2026-11-09": {
           "brand": 2
@@ -615,6 +615,50 @@
       }
     },
     {
+      "id": "1288380188186644552",
+      "display_name": "Everest/Ryan",
+      "avatar": "d85a56c15a05a7de616788d5e88ff183",
+      "points": 20,
+      "win_days": 4,
+      "done_days": 6,
+      "brand_days": 2,
+      "messages": 4,
+      "daily": {
+        "2026-11-10": {
+          "done": 2,
+          "win": 1
+        },
+        "2026-11-12": {
+          "brand": 2,
+          "done": 2
+        },
+        "2026-11-14": {
+          "done": 2
+        },
+        "2026-11-15": {
+          "done": 2
+        },
+        "2026-11-18": {
+          "win": 1
+        },
+        "2026-11-19": {
+          "win": 1
+        },
+        "2026-11-20": {
+          "done": 2
+        },
+        "2026-11-25": {
+          "win": 1
+        },
+        "2026-12-08": {
+          "done": 2
+        },
+        "2026-12-11": {
+          "brand": 2
+        }
+      }
+    },
+    {
       "id": "606065912847532044",
       "display_name": "adrian",
       "avatar": "03cd2f9825143e218a54d02ead909d4e",
@@ -649,47 +693,6 @@
         },
         "2026-11-23": {
           "win": 1
-        }
-      }
-    },
-    {
-      "id": "1288380188186644552",
-      "display_name": "Everest/Ryan",
-      "avatar": "d85a56c15a05a7de616788d5e88ff183",
-      "points": 18,
-      "win_days": 4,
-      "done_days": 6,
-      "brand_days": 1,
-      "messages": 4,
-      "daily": {
-        "2026-11-10": {
-          "done": 2,
-          "win": 1
-        },
-        "2026-11-12": {
-          "brand": 2,
-          "done": 2
-        },
-        "2026-11-14": {
-          "done": 2
-        },
-        "2026-11-15": {
-          "done": 2
-        },
-        "2026-11-18": {
-          "win": 1
-        },
-        "2026-11-19": {
-          "win": 1
-        },
-        "2026-11-20": {
-          "done": 2
-        },
-        "2026-11-25": {
-          "win": 1
-        },
-        "2026-12-08": {
-          "done": 2
         }
       }
     },
@@ -803,11 +806,11 @@
       "id": "1348508829679227002",
       "display_name": "Tammy Nguyễn",
       "avatar": "960befca83b815aaec1930a7d5df1ae6",
-      "points": 5,
-      "win_days": 5,
+      "points": 6,
+      "win_days": 6,
       "done_days": 0,
       "brand_days": 0,
-      "messages": 20,
+      "messages": 25,
       "daily": {
         "2026-11-10": {
           "win": 1
@@ -823,6 +826,9 @@
         },
         "2026-11-30": {
           "win": 1
+        },
+        "2026-12-11": {
+          "win": 1
         }
       }
     },
@@ -830,11 +836,11 @@
       "id": "1524924968188641290",
       "display_name": "Elizabeth",
       "avatar": "a6ed3ac579c0c042f92bb6d608aa67dc",
-      "points": 4,
-      "win_days": 4,
+      "points": 5,
+      "win_days": 5,
       "done_days": 0,
       "brand_days": 0,
-      "messages": 14,
+      "messages": 15,
       "daily": {
         "2026-11-18": {
           "win": 1
@@ -846,6 +852,9 @@
           "win": 1
         },
         "2026-12-10": {
+          "win": 1
+        },
+        "2026-12-11": {
           "win": 1
         }
       }
@@ -884,6 +893,21 @@
       }
     },
     {
+      "id": "970409616909410406",
+      "display_name": "@bradjsherrod",
+      "avatar": "847ad297732e2adee9e9aa30fe4a1cc2",
+      "points": 1,
+      "win_days": 1,
+      "done_days": 0,
+      "brand_days": 0,
+      "messages": 2,
+      "daily": {
+        "2026-12-11": {
+          "win": 1
+        }
+      }
+    },
+    {
       "id": "524682780127395860",
       "display_name": "Josh Marpaung",
       "avatar": "983beb063814281467781be59f027690",
@@ -903,17 +927,6 @@
       "done_days": 0,
       "brand_days": 0,
       "messages": 3,
-      "daily": {}
-    },
-    {
-      "id": "970409616909410406",
-      "display_name": "@bradjsherrod",
-      "avatar": "847ad297732e2adee9e9aa30fe4a1cc2",
-      "points": 0,
-      "win_days": 0,
-      "done_days": 0,
-      "brand_days": 0,
-      "messages": 2,
       "daily": {}
     },
     {
