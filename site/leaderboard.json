@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:32:33Z",
+  "generated_at": "2026-12-12T07:06:26Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,10 +15,10 @@
   ],
   "totals": {
     "students": 27,
-    "points": 489,
-    "messages": 168,
+    "points": 496,
+    "messages": 170,
     "pitches": 613,
-    "applications": 399,
+    "applications": 409,
     "videos": 118
   },
   "standings": {
@@ -26,7 +26,7 @@
       "leaders": [
         "1513284857390698557"
       ],
-      "score": 116,
+      "score": 119,
       "tie": false
     },
     "most_active": {
@@ -45,9 +45,9 @@
       "id": "1513284857390698557",
       "display_name": "Andres",
       "avatar": "f3a09e4b57c5642070b56b4d44914581",
-      "points": 116,
-      "win_days": 30,
-      "done_days": 32,
+      "points": 119,
+      "win_days": 31,
+      "done_days": 33,
       "brand_days": 11,
       "messages": 1,
       "daily": {
@@ -187,6 +187,10 @@
           "brand": 2,
           "done": 2,
           "win": 1
+        },
+        "2026-12-11": {
+          "win": 1,
+          "done": 2
         }
       }
     },
@@ -770,11 +774,11 @@
       "id": "614274180552196098",
       "display_name": "meli",
       "avatar": "9c1cd91921c4752bc6ed14b738d989ed",
-      "points": 8,
-      "win_days": 8,
+      "points": 11,
+      "win_days": 9,
       "done_days": 0,
-      "brand_days": 0,
-      "messages": 9,
+      "brand_days": 1,
+      "messages": 10,
       "daily": {
         "2026-11-11": {
           "win": 1
@@ -799,6 +803,10 @@
         },
         "2026-12-08": {
           "win": 1
+        },
+        "2026-12-11": {
+          "win": 1,
+          "brand": 2
         }
       }
     },
@@ -810,7 +818,7 @@
       "win_days": 6,
       "done_days": 0,
       "brand_days": 0,
-      "messages": 25,
+      "messages": 26,
       "daily": {
         "2026-11-10": {
           "win": 1
@@ -908,6 +916,21 @@
       }
     },
     {
+      "id": "1556881686451462165",
+      "display_name": "Chefglobal",
+      "avatar": "9a24c852d40b54ddd911f56c47d0f8e4",
+      "points": 1,
+      "win_days": 1,
+      "done_days": 0,
+      "brand_days": 0,
+      "messages": 1,
+      "daily": {
+        "2026-12-11": {
+          "win": 1
+        }
+      }
+    },
+    {
       "id": "524682780127395860",
       "display_name": "Josh Marpaung",
       "avatar": "983beb063814281467781be59f027690",
@@ -938,17 +961,6 @@
       "done_days": 0,
       "brand_days": 0,
       "messages": 2,
-      "daily": {}
-    },
-    {
-      "id": "1556881686451462165",
-      "display_name": "Chefglobal",
-      "avatar": "9a24c852d40b54ddd911f56c47d0f8e4",
-      "points": 0,
-      "win_days": 0,
-      "done_days": 0,
-      "brand_days": 0,
-      "messages": 1,
       "daily": {}
     },
     {
