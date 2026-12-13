@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:39:17Z",
+  "generated_at": "2026-12-13T08:38:06Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,10 +15,10 @@
   ],
   "totals": {
     "students": 27,
-    "points": 499,
+    "points": 501,
     "messages": 174,
     "pitches": 613,
-    "applications": 409,
+    "applications": 419,
     "videos": 118
   },
   "standings": {
@@ -443,9 +443,9 @@
       "id": "434557217132380167",
       "display_name": "Pasc",
       "avatar": "66223a59a29b97da97733f61d9854524",
-      "points": 67,
+      "points": 69,
       "win_days": 13,
-      "done_days": 18,
+      "done_days": 19,
       "brand_days": 9,
       "messages": 12,
       "daily": {
@@ -541,6 +541,9 @@
           "brand": 2
         },
         "2026-12-10": {
+          "done": 2
+        },
+        "2026-12-12": {
           "done": 2
         }
       }
