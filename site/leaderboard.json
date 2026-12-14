@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:07:05Z",
+  "generated_at": "2026-12-14T08:59:30Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,8 +15,8 @@
   ],
   "totals": {
     "students": 27,
-    "points": 508,
-    "messages": 182,
+    "points": 509,
+    "messages": 184,
     "pitches": 613,
     "applications": 439,
     "videos": 118
@@ -453,8 +453,8 @@
       "id": "434557217132380167",
       "display_name": "Pasc",
       "avatar": "66223a59a29b97da97733f61d9854524",
-      "points": 71,
-      "win_days": 13,
+      "points": 72,
+      "win_days": 14,
       "done_days": 20,
       "brand_days": 9,
       "messages": 14,
@@ -557,7 +557,8 @@
           "done": 2
         },
         "2026-12-13": {
-          "done": 2
+          "done": 2,
+          "win": 1
         }
       }
     },
@@ -840,7 +841,7 @@
       "win_days": 6,
       "done_days": 0,
       "brand_days": 0,
-      "messages": 28,
+      "messages": 29,
       "daily": {
         "2026-11-10": {
           "win": 1
@@ -890,6 +891,24 @@
       }
     },
     {
+      "id": "419739053722828800",
+      "display_name": "viseth",
+      "avatar": "a1eb417f5204122c39a925c349d2db2e",
+      "points": 2,
+      "win_days": 2,
+      "done_days": 0,
+      "brand_days": 0,
+      "messages": 3,
+      "daily": {
+        "2026-12-05": {
+          "win": 1
+        },
+        "2026-12-07": {
+          "win": 1
+        }
+      }
+    },
+    {
       "id": "665792610379759627",
       "display_name": "Niandra",
       "avatar": "dc1e9451a80877601cc172782898cfcc",
@@ -901,24 +920,6 @@
       "daily": {
         "2026-11-10": {
           "brand": 2
-        }
-      }
-    },
-    {
-      "id": "419739053722828800",
-      "display_name": "viseth",
-      "avatar": "a1eb417f5204122c39a925c349d2db2e",
-      "points": 2,
-      "win_days": 2,
-      "done_days": 0,
-      "brand_days": 0,
-      "messages": 2,
-      "daily": {
-        "2026-12-05": {
-          "win": 1
-        },
-        "2026-12-07": {
-          "win": 1
         }
       }
     },
