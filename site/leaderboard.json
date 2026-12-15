@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:59:30Z",
+  "generated_at": "2026-12-15T05:11:00Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,8 +15,8 @@
   ],
   "totals": {
     "students": 27,
-    "points": 509,
-    "messages": 184,
+    "points": 511,
+    "messages": 192,
     "pitches": 613,
     "applications": 439,
     "videos": 118
@@ -26,14 +26,14 @@
       "leaders": [
         "1513284857390698557"
       ],
-      "score": 123,
+      "score": 124,
       "tie": false
     },
     "most_active": {
       "leaders": [
         "750036813523189782"
       ],
-      "score": 46,
+      "score": 50,
       "tie": false,
       "ineligible": [
         "1513284857390698557"
@@ -45,8 +45,8 @@
       "id": "1513284857390698557",
       "display_name": "Andres",
       "avatar": "f3a09e4b57c5642070b56b4d44914581",
-      "points": 123,
-      "win_days": 33,
+      "points": 124,
+      "win_days": 34,
       "done_days": 34,
       "brand_days": 11,
       "messages": 1,
@@ -198,6 +198,9 @@
         "2026-12-13": {
           "done": 2,
           "win": 1
+        },
+        "2026-12-14": {
+          "win": 1
         }
       }
     },
@@ -209,7 +212,7 @@
       "win_days": 20,
       "done_days": 25,
       "brand_days": 13,
-      "messages": 46,
+      "messages": 50,
       "daily": {
         "2026-11-09": {
           "win": 1,
@@ -337,11 +340,11 @@
       "id": "101057946716209152",
       "display_name": "Sam Han",
       "avatar": "a4e2e4c1f8b6c5e94eb80e1a8f96e789",
-      "points": 75,
-      "win_days": 21,
+      "points": 76,
+      "win_days": 22,
       "done_days": 12,
       "brand_days": 15,
-      "messages": 26,
+      "messages": 29,
       "daily": {
         "2026-11-09": {
           "brand": 2,
@@ -445,6 +448,9 @@
           "win": 1
         },
         "2026-12-13": {
+          "win": 1
+        },
+        "2026-12-14": {
           "win": 1
         }
       }
@@ -841,7 +847,7 @@
       "win_days": 6,
       "done_days": 0,
       "brand_days": 0,
-      "messages": 29,
+      "messages": 30,
       "daily": {
         "2026-11-10": {
           "win": 1
