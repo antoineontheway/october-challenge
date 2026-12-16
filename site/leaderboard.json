@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:59:02Z",
+  "generated_at": "2026-12-16T03:44:36Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,11 +15,11 @@
   ],
   "totals": {
     "students": 27,
-    "points": 511,
-    "messages": 192,
-    "pitches": 613,
-    "applications": 439,
-    "videos": 118
+    "points": 517,
+    "messages": 194,
+    "pitches": 633,
+    "applications": 450,
+    "videos": 132
   },
   "standings": {
     "most_consistent": {
@@ -340,11 +340,11 @@
       "id": "101057946716209152",
       "display_name": "Sam Han",
       "avatar": "a4e2e4c1f8b6c5e94eb80e1a8f96e789",
-      "points": 76,
-      "win_days": 22,
-      "done_days": 12,
+      "points": 79,
+      "win_days": 23,
+      "done_days": 13,
       "brand_days": 15,
-      "messages": 29,
+      "messages": 31,
       "daily": {
         "2026-11-09": {
           "brand": 2,
@@ -452,6 +452,10 @@
         },
         "2026-12-14": {
           "win": 1
+        },
+        "2026-12-15": {
+          "win": 1,
+          "done": 2
         }
       }
     },
@@ -459,9 +463,9 @@
       "id": "434557217132380167",
       "display_name": "Pasc",
       "avatar": "66223a59a29b97da97733f61d9854524",
-      "points": 72,
+      "points": 74,
       "win_days": 14,
-      "done_days": 20,
+      "done_days": 21,
       "brand_days": 9,
       "messages": 14,
       "daily": {
@@ -565,6 +569,9 @@
         "2026-12-13": {
           "done": 2,
           "win": 1
+        },
+        "2026-12-15": {
+          "done": 2
         }
       }
     },
@@ -651,8 +658,8 @@
       "id": "1288380188186644552",
       "display_name": "Everest/Ryan",
       "avatar": "d85a56c15a05a7de616788d5e88ff183",
-      "points": 20,
-      "win_days": 4,
+      "points": 21,
+      "win_days": 5,
       "done_days": 6,
       "brand_days": 2,
       "messages": 5,
@@ -688,6 +695,9 @@
         },
         "2026-12-11": {
           "brand": 2
+        },
+        "2026-12-15": {
+          "win": 1
         }
       }
     },
