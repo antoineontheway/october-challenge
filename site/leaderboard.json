@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:44:36Z",
+  "generated_at": "2026-12-16T06:59:05Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,8 +15,8 @@
   ],
   "totals": {
     "students": 27,
-    "points": 517,
-    "messages": 194,
+    "points": 519,
+    "messages": 197,
     "pitches": 633,
     "applications": 450,
     "videos": 132
@@ -26,7 +26,7 @@
       "leaders": [
         "1513284857390698557"
       ],
-      "score": 124,
+      "score": 125,
       "tie": false
     },
     "most_active": {
@@ -45,11 +45,11 @@
       "id": "1513284857390698557",
       "display_name": "Andres",
       "avatar": "f3a09e4b57c5642070b56b4d44914581",
-      "points": 124,
-      "win_days": 34,
+      "points": 125,
+      "win_days": 35,
       "done_days": 34,
       "brand_days": 11,
-      "messages": 1,
+      "messages": 2,
       "daily": {
         "2026-11-09": {
           "brand": 2,
@@ -200,6 +200,9 @@
           "win": 1
         },
         "2026-12-14": {
+          "win": 1
+        },
+        "2026-12-15": {
           "win": 1
         }
       }
@@ -662,7 +665,7 @@
       "win_days": 5,
       "done_days": 6,
       "brand_days": 2,
-      "messages": 5,
+      "messages": 6,
       "daily": {
         "2026-11-10": {
           "done": 2,
@@ -778,43 +781,11 @@
       }
     },
     {
-      "id": "175924038122733568",
-      "display_name": "quynhchu",
-      "avatar": "62e446ff69753b838da2e86b44883a83",
-      "points": 12,
-      "win_days": 4,
-      "done_days": 0,
-      "brand_days": 4,
-      "messages": 0,
-      "daily": {
-        "2026-11-11": {
-          "win": 1,
-          "brand": 2
-        },
-        "2026-11-12": {
-          "brand": 2
-        },
-        "2026-11-13": {
-          "brand": 2
-        },
-        "2026-11-16": {
-          "win": 1,
-          "brand": 2
-        },
-        "2026-11-17": {
-          "win": 1
-        },
-        "2026-11-19": {
-          "win": 1
-        }
-      }
-    },
-    {
       "id": "614274180552196098",
       "display_name": "meli",
       "avatar": "9c1cd91921c4752bc6ed14b738d989ed",
-      "points": 11,
-      "win_days": 9,
+      "points": 12,
+      "win_days": 10,
       "done_days": 0,
       "brand_days": 1,
       "messages": 10,
@@ -846,6 +817,41 @@
         "2026-12-11": {
           "win": 1,
           "brand": 2
+        },
+        "2026-12-15": {
+          "win": 1
+        }
+      }
+    },
+    {
+      "id": "175924038122733568",
+      "display_name": "quynhchu",
+      "avatar": "62e446ff69753b838da2e86b44883a83",
+      "points": 12,
+      "win_days": 4,
+      "done_days": 0,
+      "brand_days": 4,
+      "messages": 0,
+      "daily": {
+        "2026-11-11": {
+          "win": 1,
+          "brand": 2
+        },
+        "2026-11-12": {
+          "brand": 2
+        },
+        "2026-11-13": {
+          "brand": 2
+        },
+        "2026-11-16": {
+          "win": 1,
+          "brand": 2
+        },
+        "2026-11-17": {
+          "win": 1
+        },
+        "2026-11-19": {
+          "win": 1
         }
       }
     },
@@ -970,9 +976,9 @@
       }
     },
     {
-      "id": "524682780127395860",
-      "display_name": "Josh Marpaung",
-      "avatar": "983beb063814281467781be59f027690",
+      "id": "773004432593256448",
+      "display_name": "Jackson \"Naskaj\"",
+      "avatar": "2521d2ad67ed3a0095706108cb1cb927",
       "points": 0,
       "win_days": 0,
       "done_days": 0,
@@ -981,14 +987,14 @@
       "daily": {}
     },
     {
-      "id": "773004432593256448",
-      "display_name": "Jackson \"Naskaj\"",
-      "avatar": "2521d2ad67ed3a0095706108cb1cb927",
+      "id": "524682780127395860",
+      "display_name": "Josh Marpaung",
+      "avatar": "983beb063814281467781be59f027690",
       "points": 0,
       "win_days": 0,
       "done_days": 0,
       "brand_days": 0,
-      "messages": 3,
+      "messages": 4,
       "daily": {}
     },
     {
