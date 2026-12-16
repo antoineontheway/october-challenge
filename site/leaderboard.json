@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:13:02Z",
+  "generated_at": "2026-12-16T18:57:08Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,8 +15,8 @@
   ],
   "totals": {
     "students": 27,
-    "points": 519,
-    "messages": 197,
+    "points": 523,
+    "messages": 198,
     "pitches": 633,
     "applications": 450,
     "videos": 132
@@ -343,10 +343,10 @@
       "id": "101057946716209152",
       "display_name": "Sam Han",
       "avatar": "a4e2e4c1f8b6c5e94eb80e1a8f96e789",
-      "points": 79,
-      "win_days": 23,
+      "points": 82,
+      "win_days": 24,
       "done_days": 13,
-      "brand_days": 15,
+      "brand_days": 16,
       "messages": 31,
       "daily": {
         "2026-11-09": {
@@ -459,6 +459,10 @@
         "2026-12-15": {
           "win": 1,
           "done": 2
+        },
+        "2026-12-16": {
+          "win": 1,
+          "brand": 2
         }
       }
     },
@@ -889,11 +893,11 @@
       "id": "1524924968188641290",
       "display_name": "Elizabeth",
       "avatar": "a6ed3ac579c0c042f92bb6d608aa67dc",
-      "points": 5,
-      "win_days": 5,
+      "points": 6,
+      "win_days": 6,
       "done_days": 0,
       "brand_days": 0,
-      "messages": 16,
+      "messages": 17,
       "daily": {
         "2026-11-18": {
           "win": 1
@@ -908,6 +912,9 @@
           "win": 1
         },
         "2026-12-11": {
+          "win": 1
+        },
+        "2026-12-16": {
           "win": 1
         }
       }
