@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:57:59Z",
+  "generated_at": "2026-12-18T23:44:26Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -15,7 +15,7 @@
   ],
   "totals": {
     "students": 27,
-    "points": 535,
+    "points": 537,
     "messages": 221,
     "pitches": 643,
     "applications": 460,
@@ -26,7 +26,7 @@
       "leaders": [
         "1513284857390698557"
       ],
-      "score": 128,
+      "score": 130,
       "tie": false
     },
     "most_active": {
@@ -45,10 +45,10 @@
       "id": "1513284857390698557",
       "display_name": "Andres",
       "avatar": "f3a09e4b57c5642070b56b4d44914581",
-      "points": 128,
+      "points": 130,
       "win_days": 36,
       "done_days": 34,
-      "brand_days": 12,
+      "brand_days": 13,
       "messages": 2,
       "daily": {
         "2026-11-09": {
@@ -208,6 +208,9 @@
         "2026-12-16": {
           "brand": 2,
           "win": 1
+        },
+        "2026-12-18": {
+          "brand": 2
         }
       }
     },
