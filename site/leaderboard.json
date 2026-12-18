@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:01:39Z",
+  "generated_at": "2026-12-18T18:57:59Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
@@ -16,7 +16,7 @@
   "totals": {
     "students": 27,
     "points": 535,
-    "messages": 220,
+    "messages": 221,
     "pitches": 643,
     "applications": 460,
     "videos": 132
@@ -686,7 +686,7 @@
       "win_days": 5,
       "done_days": 6,
       "brand_days": 2,
-      "messages": 7,
+      "messages": 8,
       "daily": {
         "2026-11-10": {
           "done": 2,
