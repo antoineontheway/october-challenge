@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T23:37:23Z",
+  "generated_at": "2026-12-21T17:55:49Z",
   "challenge_name": "EOY Challenge",
   "community_name": "UGC Buildout",
   "challenge_start": "2026-11-09",
   "challenge_end": "2026-12-20",
   "timezone": "America/Los_Angeles",
-  "final": false,
+  "final": true,
   "max_points_per_day": 5,
   "most_active_channels": [
     "general",
